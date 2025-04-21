@@ -1,0 +1,18 @@
+<h1>New Entry</h1>
+
+<%= form_with model: @entry do |form| %>
+    <div>
+    
+        <%= form.label :title %>
+        <%= form.text_field :title %>
+    </div>
+
+    <div>
+        <%= form.label :body %>
+        <%= form.text_area :body %>
+    </div>
+
+    <%= form.button %>
+    
+    <%= link_to "Back to Home", root_path, class: "button" %>
+<% end %>
